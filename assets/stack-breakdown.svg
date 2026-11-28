@@ -1,0 +1,28 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="100%" role="img" aria-label="Gilfoyle Stack Breakdown">
+  <rect x="1" y="1" width="838" height="208" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <text x="26" y="34" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="12" font-weight="bold">RUNTIME &amp; LANGUAGE ALLOCATION // ZERO BLOAT POLICY</text>
+  <line x1="26" y1="48" x2="814" y2="48" stroke="#21262d" stroke-width="1"/>
+
+  <!-- Stacked bar -->
+  <rect x="26" y="64" width="330" height="14" rx="3" fill="#58a6ff"/>
+  <rect x="360" y="64" width="188" height="14" rx="3" fill="#a371f7"/>
+  <rect x="552" y="64" width="142" height="14" rx="3" fill="#3fb950"/>
+  <rect x="698" y="64" width="116" height="14" rx="3" fill="#d29922"/>
+
+  <text y="106" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">
+    <tspan x="26" fill="#58a6ff">●</tspan><tspan x="44">C / Bare-Metal</tspan><tspan x="250" fill="#8b949e">42.0%</tspan>
+    <tspan x="430" fill="#a371f7">●</tspan><tspan x="448">Assembly / Kernel</tspan><tspan x="660" fill="#8b949e">24.0%</tspan>
+  </text>
+  <text y="132" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">
+    <tspan x="26" fill="#3fb950">●</tspan><tspan x="44">Bash / POSIX Shell</tspan><tspan x="250" fill="#8b949e">18.0%</tspan>
+    <tspan x="430" fill="#d29922">●</tspan><tspan x="448">Python (Daemons)</tspan><tspan x="660" fill="#8b949e">16.0%</tspan>
+  </text>
+
+  <line x1="26" y1="152" x2="814" y2="152" stroke="#21262d" stroke-width="1"/>
+  <text y="180" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="13">
+    <tspan x="26" fill="#ff4d4f">✖</tspan>
+    <tspan x="44" fill="#ff7b72" font-weight="bold">Java / XML / Serverless / Left-Pad:</tspan>
+    <tspan x="348" fill="#ff4d4f" font-weight="bold">0.00%</tspan>
+    <tspan x="415" fill="#8b949e">(strictly prohibited by perimeter policy)</tspan>
+  </text>
+</svg>

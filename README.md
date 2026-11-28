@@ -23,6 +23,10 @@ I design fault-tolerant distributed infrastructure, harden kernels, and keep bar
 </p>
 
 <p align="center">
+  <img src="./assets/stack-breakdown.svg" alt="Stack Breakdown" />
+</p>
+
+<p align="center">
   <img src="./assets/dinesh-incident-log.svg" alt="Dinesh Incident Counter" />
 </p>
 
