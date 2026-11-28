@@ -1,0 +1,25 @@
+name: Anton Heartbeat
+on:
+  schedule:
+    - cron: "0 */6 * * *"
+  workflow_dispatch:
+
+permissions:
+  contents: write
+
+jobs:
+  heartbeat:
+    runs-on: ubuntu-latest
+    steps:
+      - uses: actions/checkout@v4
+      - name: Update Anton live telemetry SVG
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+        run: python3 scripts/update_telemetry.py
+      - name: Commit updated telemetry
+        run: |
+          git config user.name "Anton Watchdog"
+          git config user.email "anton@piedpiper.local"
+          git add assets/anton-telemetry.svg
+          git diff --staged --quiet || git commit -m "chore(anton): sync live cluster telemetry"
+          git push
