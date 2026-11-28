@@ -1,0 +1,26 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="100%" role="img" aria-label="anton@piedpiper terminal banner">
+  <rect x="1" y="1" width="838" height="208" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+  <path d="M1 11 A10 10 0 0 1 11 1 H829 A10 10 0 0 1 839 11 V36 H1 Z" fill="#161b22"/>
+  <line x1="1" y1="36" x2="839" y2="36" stroke="#30363d" stroke-width="1"/>
+  <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56"/>
+  <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e"/>
+  <circle cx="58" cy="18.5" r="5.5" fill="#27c93f"/>
+  <text x="420" y="23" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">anton@piedpiper: ~/profile — ssh (hardened)</text>
+
+  <text x="26" y="70" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
+    <tspan fill="#ff4d4f">anton@piedpiper</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ whoami</tspan>
+  </text>
+  <text x="26" y="96" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="bold">
+    bertram_gilfoyle <tspan fill="#8b949e" font-weight="normal">// systems_architect | infosec | bare_metal</tspan>
+  </text>
+
+  <text x="26" y="132" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
+    <tspan fill="#ff4d4f">anton@piedpiper</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ systemctl status anton son-of-anton</tspan>
+  </text>
+  <text x="26" y="158" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+    <tspan fill="#3fb950">●</tspan> anton.service       <tspan fill="#3fb950">active (running)</tspan> <tspan fill="#8b949e">— 0% cloud, 100% mine</tspan>
+  </text>
+  <text x="26" y="182" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
+    <tspan fill="#ff4d4f">●</tspan> son-of-anton.target <tspan fill="#ff7b72">armed</tspan>            <tspan fill="#8b949e">— auditing dinesh's commits</tspan>
+  </text>
+</svg>
