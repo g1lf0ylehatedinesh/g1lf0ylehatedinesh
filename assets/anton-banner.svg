@@ -1,26 +1,49 @@
-<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 210" width="100%" role="img" aria-label="anton@piedpiper terminal banner">
-  <rect x="1" y="1" width="838" height="208" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 840 220" width="100%" role="img" aria-label="anton@piedpiper terminal banner">
+  <rect x="1" y="1" width="838" height="218" rx="10" fill="#0d1117" stroke="#30363d" stroke-width="1.5"/>
   <path d="M1 11 A10 10 0 0 1 11 1 H829 A10 10 0 0 1 839 11 V36 H1 Z" fill="#161b22"/>
   <line x1="1" y1="36" x2="839" y2="36" stroke="#30363d" stroke-width="1"/>
   <circle cx="22" cy="18.5" r="5.5" fill="#ff5f56"/>
   <circle cx="40" cy="18.5" r="5.5" fill="#ffbd2e"/>
   <circle cx="58" cy="18.5" r="5.5" fill="#27c93f"/>
-  <text x="420" y="23" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">anton@piedpiper: ~/profile — ssh (hardened)</text>
+  <text x="420" y="23" text-anchor="middle" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="12">anton@piedpiper: ~/profile — ssh (hardened, zero-trust)</text>
 
+  <!-- Left terminal text -->
   <text x="26" y="70" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
     <tspan fill="#ff4d4f">anton@piedpiper</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ whoami</tspan>
   </text>
   <text x="26" y="96" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="15" font-weight="bold">
-    bertram_gilfoyle <tspan fill="#8b949e" font-weight="normal">// systems_architect | infosec | bare_metal</tspan>
+    bertram_gilfoyle <tspan fill="#8b949e" font-weight="normal">// systems_architect | infosec</tspan>
   </text>
 
   <text x="26" y="132" fill="#8b949e" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="14">
     <tspan fill="#ff4d4f">anton@piedpiper</tspan><tspan fill="#8b949e">:</tspan><tspan fill="#58a6ff">~</tspan><tspan fill="#8b949e">$ systemctl status anton son-of-anton</tspan>
   </text>
-  <text y="158" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
-    <tspan x="26" fill="#3fb950">●</tspan><tspan x="44">anton.service</tspan><tspan x="220" fill="#3fb950">active (running)</tspan><tspan x="370" fill="#8b949e">— 0% cloud, 100% mine</tspan>
+  <text y="158" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">
+    <tspan x="26" fill="#3fb950">●</tspan><tspan x="44">anton.service</tspan><tspan x="216" fill="#3fb950">active (running)</tspan><tspan x="364" fill="#8b949e">— 0% cloud</tspan>
   </text>
-  <text y="182" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13.5">
-    <tspan x="26" fill="#ff4d4f">●</tspan><tspan x="44">son-of-anton.target</tspan><tspan x="220" fill="#ff7b72">armed</tspan><tspan x="370" fill="#8b949e">— auditing dinesh's commits</tspan>
+  <text y="182" fill="#e6edf3" font-family="'SFMono-Regular', Consolas, 'Liberation Mono', Menlo, monospace" font-size="13">
+    <tspan x="26" fill="#ff4d4f">●</tspan><tspan x="44">son-of-anton.target</tspan><tspan x="216" fill="#ff7b72">armed</tspan><tspan x="364" fill="#8b949e">— watching @dinesh</tspan>
   </text>
+
+  <!-- Right mini Anton server rack graphic -->
+  <g transform="translate(650, 52)">
+    <rect x="0" y="0" width="164" height="146" rx="6" fill="#090c10" stroke="#30363d" stroke-width="1.2"/>
+    <text x="12" y="18" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10" font-weight="bold">RACK-01 // ANTON</text>
+    <rect x="12" y="28" width="140" height="22" rx="3" fill="#161b22" stroke="#262c36"/>
+    <circle cx="24" cy="39" r="3" fill="#3fb950"/>
+    <circle cx="35" cy="39" r="3" fill="#3fb950"/>
+    <rect x="52" y="36" width="88" height="6" rx="2" fill="#21262d"/>
+
+    <rect x="12" y="56" width="140" height="22" rx="3" fill="#161b22" stroke="#262c36"/>
+    <circle cx="24" cy="67" r="3" fill="#3fb950"/>
+    <circle cx="35" cy="67" r="3" fill="#58a6ff"/>
+    <rect x="52" y="64" width="88" height="6" rx="2" fill="#21262d"/>
+
+    <rect x="12" y="84" width="140" height="22" rx="3" fill="#161b22" stroke="#262c36"/>
+    <circle cx="24" cy="95" r="3" fill="#ff4d4f"/>
+    <circle cx="35" cy="95" r="3" fill="#ff4d4f"/>
+    <rect x="52" y="92" width="88" height="6" rx="2" fill="#21262d"/>
+
+    <text x="12" y="130" fill="#8b949e" font-family="'SFMono-Regular', Consolas, Menlo, monospace" font-size="10">COOLANT: <tspan fill="#58a6ff">34.2°C</tspan> | <tspan fill="#3fb950">NOMINAL</tspan></text>
+  </g>
 </svg>
